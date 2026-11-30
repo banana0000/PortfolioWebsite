@@ -11285,3 +11285,85 @@ html {
   -webkit-text-fill-color: #fff;
   color: #fff !important;
 }
+
+/* Hamburger: no frame, gradient icon */
+#mainNav .navbar-toggler {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+#mainNav .navbar-toggler::before {
+  display: none;
+}
+#mainNav .navbar-toggler i {
+  font-size: 1.6rem;
+  background-image: linear-gradient(90deg, #1abc9c 0%, #3fa9f5 50%, #a66cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* ===== Footer matching the black gradient navbar ===== */
+#contact.footer {
+  position: relative;
+  padding-top: 3.5rem;
+  padding-bottom: 2.5rem;
+  background:
+    radial-gradient(ellipse 50% 90% at 10% 100%, rgba(26, 188, 156, 0.14), transparent 70%),
+    radial-gradient(ellipse 50% 90% at 90% 0%, rgba(166, 108, 255, 0.14), transparent 70%),
+    #000 !important;
+}
+#contact.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #1abc9c, #3fa9f5, #a66cff);
+}
+#contact.footer h4 {
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  background-image: linear-gradient(90deg, #1abc9c 0%, #3fa9f5 50%, #a66cff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+/* Social buttons: gradient ring, gradient fill on hover */
+#contact .btn-social {
+  position: relative;
+  margin: 0 0.5rem !important;
+  color: #fff;
+  border: 0 !important;
+  background: rgba(255, 255, 255, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+#contact .btn-social::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 100%;
+  padding: 2px;
+  background: linear-gradient(135deg, #1abc9c, #3fa9f5, #a66cff);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+#contact .btn-social:hover,
+#contact .btn-social:focus {
+  color: #fff;
+  background: linear-gradient(135deg, #1abc9c, #3fa9f5, #a66cff);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(63, 169, 245, 0.35);
+}
+/* Copyright bar */
+.copyright {
+  background: #000 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.55) !important;
+  letter-spacing: 0.03em;
+}
